@@ -1,4 +1,4 @@
-#import "IVMediaInfoPlugin.h"
+#import "./include/media_info/IVMediaInfoPlugin.h"
 
 #import <AVFoundation/AVFoundation.h>
 #import <ImageIO/ImageIO.h>
